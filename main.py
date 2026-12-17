@@ -29,22 +29,22 @@ TITLE = "MIDNIGHT EGG FRIED RICE | 1 bowl | 12 min | 1 frying pan"
 
 INGREDIENTS = [
     "250 g cold cooked rice (1 heaped mug)",
-    "2 eggs, beaten with a pinch of salt",
+    "2 eggs, beaten with 1/4 tsp salt",
     "1 tbsp (15 ml) neutral oil",
     "2 garlic cloves, sliced",
     "80 g frozen peas, straight from the freezer",
     "1 tbsp (15 ml) soy sauce + 1 tsp sugar, stirred",
-    "1 spring onion, sliced",
+    "1 spring onion, white and green sliced apart",
 ]
 
 METHOD = [
     "Crumble rice with wet fingers so no clumps remain.",
-    "Heat oil in pan on high for 1 min, until it shimmers.",
-    "Garlic + white of onion in; stir 30 s.",
+    "Heat oil in the pan on high for 1 min, until it shimmers.",
+    "Add garlic and onion whites; stir 30 s.",
     "Pour in eggs; stir 20 s until half set.",
-    "Add rice; press flat, leave 1 min to crisp, toss. Do this 3 times.",
+    "Add rice; press flat, leave 1 min to crisp, toss. 3 rounds = 3 min.",
     "Add peas; stir 2 min until steaming.",
-    "Pour soy mix round the pan edge; toss 30 s. Top with green onion.",
+    "Pour soy mix round the pan edge; toss 30 s. Top with onion greens.",
 ]
 
 PRO_TIP = ("Pour the soy onto the hot pan edge, not the rice: it sizzles and "
@@ -58,7 +58,7 @@ def build() -> str:
     lines += [f"- {item}" for item in INGREDIENTS]
     lines += ["", "METHOD"]
     lines += [f"{n}. {step}" for n, step in enumerate(METHOD, 1)]
-    lines += ["", f"PRO TIP: {PRO_TIP}", f"SAFE: {SAFETY}"]
+    lines += ["", f"PRO TIP: {PRO_TIP}", f"SAFETY: {SAFETY}"]
     return "\n".join(lines)
 
 
