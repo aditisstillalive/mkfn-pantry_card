@@ -25,31 +25,32 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 CAP = 1000
 TARGET = (600, 950)
 
-TITLE = "MIDNIGHT EGG FRIED RICE | 1 bowl | 12 min | 1 frying pan"
+TITLE = "MIDNIGHT EGG FRIED RICE | 1 bowl | 12 min | 1 pan"
 
 INGREDIENTS = [
     "250 g cold cooked rice (1 heaped mug)",
     "2 eggs, beaten with 1/4 tsp salt",
     "1 tbsp (15 ml) neutral oil",
     "2 garlic cloves, sliced",
-    "80 g frozen peas, straight from the freezer",
+    "80 g frozen peas, still frozen",
     "1 tbsp (15 ml) soy sauce + 1 tsp sugar, stirred",
-    "1 spring onion, white and green sliced apart",
+    "1 spring onion, whites and greens sliced apart",
 ]
 
 METHOD = [
-    "Crumble rice with wet fingers so no clumps remain.",
+    "Break up rice clumps with wet fingers.",
     "Heat oil in the pan on high for 1 min, until it shimmers.",
     "Add garlic and onion whites; stir 30 s.",
     "Pour in eggs; stir 20 s until half set.",
     "Add rice; press flat, leave 1 min to crisp, toss. 3 rounds = 3 min.",
     "Add peas; stir 2 min until steaming.",
-    "Pour soy mix round the pan edge; toss 30 s. Top with onion greens.",
+    "Pour soy mix on the hot pan edge (not the rice) to caramelise; "
+    "toss 30 s. Top with greens.",
 ]
 
-PRO_TIP = ("Pour the soy onto the hot pan edge, not the rice: it sizzles and "
-           "caramelises, giving takeaway wok flavour with no wok.")
-SAFETY = ("Only use rice chilled within 1 h of cooking and eaten within 24 h; "
+PRO_TIP = ("No leftover rice? Cook it, spread thin on a plate and freeze "
+           "10 min: dry, cold grains fry; fresh warm rice turns to mush.")
+SAFETY = ("Use rice chilled within 1 h of cooking and kept under 24 h; "
           "serve steaming hot.")
 
 
@@ -66,6 +67,8 @@ def main() -> None:
     card = build()
     if not 1 <= len(card) <= CAP:
         raise SystemExit(f"card is {len(card)} chars, over the {CAP} cap")
+    if not TARGET[0] <= len(card) <= TARGET[1]:
+        raise SystemExit(f"card is {len(card)} chars, outside {TARGET}")
     out = os.environ.get("ENTRY_PATH", "/output/entry.txt")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as fh:
