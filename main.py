@@ -38,8 +38,8 @@ INGREDIENTS = [
 ]
 
 METHOD = [
-    "Break up rice clumps with wet fingers.",
-    "Heat oil in the pan on high for 1 min, until it shimmers.",
+    "Prep veg, eggs, soy; break rice clumps with wet fingers.",
+    "Heat oil on high 1 min until it shimmers.",
     "Add garlic and onion whites; stir 30 s.",
     "Pour in eggs; stir 20 s until half set.",
     "Add rice; press flat, leave 1 min to crisp, toss. 3 rounds = 3 min.",
